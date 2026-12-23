@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+  <style>
+    /* Basic page style */
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f6fb; color: #222; }
+
+    /* Header with a gradient background */
+    header { background: linear-gradient(135deg, #4f46e5, #06b6d4); color: white; text-align: center; padding: 50px 20px; }
+    header h1 { margin: 0 0 10px; font-size: 2.4rem; animation: slideDown 1s ease; }
+    header p { margin: 0; animation: fadeIn 2s ease; }
+
+    /* CSS animations */
+    @keyframes slideDown { from { transform: translateY(-40px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+
+    nav { background: #1e1b4b; text-align: center; }
+    nav a { display: inline-block; color: white; text-decoration: none; padding: 14px 22px; transition: background 0.3s; }
+    nav a:hover { background: #4f46e5; }
+
+    main { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+    h2 { color: #1e1b4b; border-bottom: 3px solid #4f46e5; padding-bottom: 6px; }
+
+    /* Cards with hover effect */
+    .cards { display: flex; gap: 20px; flex-wrap: wrap; }
+    .card { flex: 1 1 220px; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s; }
+    .card:hover { transform: translateY(-8px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+
+    /* Animated button */
+    .btn { display: inline-block; margin-top: 15px; padding: 12px 26px; background: #f59e0b; color: white; border: none;
+           border-radius: 30px; font-size: 1rem; cursor: pointer; animation: pulse 2s infinite; }
+    .btn:hover { background: #d97706; }
+
+    footer { text-align: center; padding: 20px; background: #1e1b4b; color: #ddd; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My First Website</h1>
+    <p>Built with HTML, CSS and JavaScript</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I am a CSE student learning front end development. This page is my practice project for HTML, CSS and JavaScript.</p>
+    </section>
+
+    <section id="skills">
+      <h2>What I Learned</h2>
+      <div class="cards">
+        <div class="card"><h3>HTML</h3><p>Structure of web pages: headings, lists, links, images and forms.</p></div>
+        <div class="card"><h3>CSS</h3><p>Colors, layout, animation and hover effects.</p></div>
+        <div class="card"><h3>JavaScript</h3><p>Interactivity, events and form validation.</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Say Hello</h2>
+      <button class="btn" id="helloBtn">Click Me</button>
+      <p id="message"></p>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 My First Website</footer>
+
+  <script>
+    // Show a message when the button is clicked
+    document.getElementById('helloBtn').addEventListener('click', function () {
+      document.getElementById('message').textContent = 'Hello! Thanks for visiting my website.';
+    });
+  </script>
+</body>
+</html>
