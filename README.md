@@ -15,6 +15,3 @@ A simple one-page website I built while learning front end development as a CSE 
 
 ## How to Run
 Download `index.html` and open it in any web browser.
-
-## Live Demo
-https://Himel895.github.io/my-first-website/
